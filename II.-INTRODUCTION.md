@@ -44,7 +44,7 @@ Original Publication: DeLano, W. L. (2002) The PyMOL Molecular Graphics System.
 
 In any case, we have tried hard to be as clear and concise as possible. Comments and questions are welcome, please send them to the AMDock mailing list.\
 
-1.1	How to cite AMDock?\
+1.1	How to cite AMDock?
 When using AMDock program, please reference:
 _Coming soon!..._
 and the original publication of the corresponding module.
