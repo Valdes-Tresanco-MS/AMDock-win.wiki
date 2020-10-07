@@ -1,16 +1,16 @@
-[HOME](https://github.com/Valdes-Tresanco-MS/AMDock-win/wiki)
+[**HOME**](https://github.com/Valdes-Tresanco-MS/AMDock-win/wiki)
 
-[TABLE OF CONTENTS](TABLE-OF-CONTENTS)
+[**TABLE OF CONTENTS**](TABLE-OF-CONTENTS)
 
-[INTRODUCTION](1.-INTRODUCTION)
+[**INTRODUCTION**](1.-INTRODUCTION)
 
-[CITE AMDOCK](1.1-Cite-AMDock)
+[**CITE AMDOCK**](1.1-Cite-AMDock)
 
-[INSTALLATION](2.-DOWNLOAD-AND-INSTALLATION)
+[**INSTALLATION**](2.-DOWNLOAD-AND-INSTALLATION)
 
-[WORKFLOW and GUI](3.-AMDock-WORKFLOW-and-GUI)
+[**WORKFLOW and GUI**](3.-AMDock-WORKFLOW-and-GUI)
 
-[TUTORIALS](4.-TUTORIALS)
+[**TUTORIALS**](4.-TUTORIALS)
 * [Simple Docking](4.2-Simple-docking)
     * [Custom Box](4.2.1-Custom-box-with-Autodock4Zn)
     * [Box centered on Hetero](4.2.2-Box-centered-on-Hetero-using-Autodock-Vina)
@@ -25,7 +25,7 @@
     * [Docking allosteric inhibitor](4.5.2-Docking-to-allosteric-binding-sites...)
     * [User-define AD4 parameters file](4.5.3-Input-a-customized-AD4-parameter-file...)
 
-[APPENDIX](5.-APPENDIX)
+[**APPENDIX**](5.-APPENDIX)
 * [Box customization](5.1-Change-Box-specifications-on-AMDock-PyMol-plugin)
 * [High Quality Images](5.2-Making-a-high-quality-image-for-publications)
 * [Analyze stored results](5.3-Analysing-stored-results)
