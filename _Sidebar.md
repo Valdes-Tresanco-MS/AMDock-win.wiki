@@ -1,5 +1,15 @@
 [HOME](https://github.com/Valdes-Tresanco-MS/AMDock-win/wiki)
 
-[TABLE OF CONTENTS](./Table%20Of%20Contents)
+[TABLE OF CONTENTS](./TABLE%20OF%20CONTENTS)
 
-Tutorials
+[INTRODUCTION]()
+
+[CITE AMDOCK](1.1-Cite-AMDock)
+
+[INSTALLATION](./2.-DOWNLOAD-AND-INSTALLATION)
+
+[WORKFLOW and GUI](./3.-AMDock-WORKFLOW-and-GUI)
+
+[TUTORIALS]()
+
+[APPENDIX]()
