@@ -23,7 +23,7 @@
 * [Additional tutorials](4.5-Additional-Tutorials)
     * ["In unity, strength"](4.5.1-In-unity,-strength...)
     * [Docking allosteric inhibitor](4.5.2-Docking-to-allosteric-binding-sites...)
-    * [User-define AD4 parameters file](4.5.3-Input-a-customized-AD4-parameter-file...)
+    * [User-define AD4 parameters file](4.5.3-Input-a-customized-AD4-parameter-file)
 
 [**APPENDIX**](5.-APPENDIX)
 * [Box customization](5.1-Change-Box-specifications-on-AMDock-PyMol-plugin)
