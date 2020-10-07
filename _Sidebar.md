@@ -19,7 +19,7 @@
     * [Box centered on residues(s)](4.2.3-Centered-on-residue(s)-using-AutoDock-Vina)
     * [Automatic mode](4.2.4-Automatic-mode-using-AutoDock-Vina)
 * [Off-target Docking](4.3-Off-target-docking)
-* [scoring](4.4-Scoring)
+* [Scoring](4.4-Scoring)
 * [Additional tutorials](4.5-Additional-Tutorials)
     * ["In unity, strength"](4.5.1-In-unity,-strength...)
     * [Docking allosteric inhibitor](4.5.2-Docking-to-allosteric-binding-sites...)
